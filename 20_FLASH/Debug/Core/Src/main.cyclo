@@ -1,0 +1,5 @@
+../Core/Src/main.c:50:6:WriteMemory	1
+../Core/Src/main.c:68:10:ReadMemory	1
+../Core/Src/main.c:91:5:main	1
+../Core/Src/main.c:137:6:SystemClock_Config	3
+../Core/Src/main.c:182:6:Error_Handler	1

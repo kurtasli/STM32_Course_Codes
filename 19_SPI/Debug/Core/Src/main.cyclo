@@ -1,0 +1,10 @@
+../Core/Src/main.c:54:9:SPI_MEMS_Read	1
+../Core/Src/main.c:76:6:SPI_MEMS_Write	1
+../Core/Src/main.c:96:10:ReadXAxis	1
+../Core/Src/main.c:110:10:ReadYAxis	1
+../Core/Src/main.c:124:10:ReadZAxis	1
+../Core/Src/main.c:164:5:main	4
+../Core/Src/main.c:233:6:SystemClock_Config	3
+../Core/Src/main.c:275:13:MX_SPI1_Init	2
+../Core/Src/main.c:313:13:MX_GPIO_Init	1
+../Core/Src/main.c:358:6:Error_Handler	1
